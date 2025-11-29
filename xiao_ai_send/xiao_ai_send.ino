@@ -240,11 +240,8 @@ static void espnow_send_task(void *arg) {
  */
 void setup() {
   Serial.begin(115200);
-  while (!Serial);
+  // while (!Serial);
   
-  Serial.println("\n===========================================");
-  Serial.println("  Edge Impulse + ESP-NOW Control v3.0");
-  Serial.println("===========================================\n");
 
   // Initialize GPIO pins
   pinMode(DEVICE1_PIN, OUTPUT);
