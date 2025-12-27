@@ -27,17 +27,17 @@
 #define DEVICE2_PIN 8  // Device 2 (GPIO 8)
 
 // Label indices - QUAN TRỌNG: Phải khớp với thứ tự train trên Edge Impulse
-#define LABEL_DEVICE1_ON  0   // Ví dụ: "bật đèn 1", "turn on light 1"
-#define LABEL_DEVICE1_OFF 3   // Ví dụ: "tắt đèn 1", "turn off light 1"
-#define LABEL_DEVICE2_ON  1   // Ví dụ: "bật đèn 2", "turn on light 2"
-#define LABEL_DEVICE2_OFF 4   // Ví dụ: "tắt đèn 2", "turn off light 2"
-#define LABEL_NOISE       2   // Background noise/unknown
+#define LABEL_DEVICE1_ON  0   // on light
+#define LABEL_DEVICE1_OFF 3   // off light
+#define LABEL_DEVICE2_ON  1   // on fan
+#define LABEL_DEVICE2_OFF 4   // off fan
+#define LABEL_NOISE       2   // noise
 
-/* ESP-NOW Configuration --------------------------------------------------- */
+
 // MAC Address của ESP32 receiver: 1C:69:20:2B:9B:08
 uint8_t receiverMacAddress[] = {0x1C, 0x69, 0x20, 0x2B, 0x9B, 0x08};
 
-// ESP-NOW data structure - PHẢI GIỐNG NHAU Ở CẢ 2 THIẾT BỊ
+// ESP-NOW data structure 
 typedef struct __attribute__((packed)) {
   uint8_t device_id;      // 1 or 2
   uint8_t state;          // 0 = OFF, 1 = ON
